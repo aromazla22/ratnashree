@@ -80,11 +80,12 @@
         background-color: var(--bg-body);
         color: var(--text-main);
         font-family: var(--font-body);
-        font-weight: 400; /* Increased weight for readability */
-        line-height: 1.8; /* Increased line-height */
+        font-weight: 400;
+        line-height: 1.8;
         -webkit-font-smoothing: antialiased;
+        -webkit-text-size-adjust: 100%; /* iOS: prevent auto text resizing causing overlap */
         overflow-x: hidden;
-        font-size: 1.05rem; /* Slightly larger base size */
+        font-size: 1.05rem;
       }
 
       /* TYPOGRAPHY */
@@ -219,7 +220,7 @@
       }
 
       header.scrolled {
-        background-color: rgba(246, 244, 239, 0.95); /* Matches --bg-body */
+        background-color: rgba(246, 244, 239, 0.95);
         backdrop-filter: blur(5px);
         box-shadow: 0 2px 20px rgba(0, 0, 0, 0.03);
         padding: var(--spacing-sm) 0;
@@ -328,7 +329,6 @@
         overflow: hidden;
       }
 
-      /* Abstract stone background pattern */
       .hero::before {
         content: '';
         position: absolute;
@@ -406,7 +406,6 @@
         color: #a8a4a0;
       }
 
-      /* Ensure readability on dark background */
       .stones-section .category-desc {
         opacity: 0.9;
         font-weight: 300;
@@ -460,7 +459,7 @@
       }
 
       .gem-card {
-        background: var(--bg-card); /* Specific card background */
+        background: var(--bg-card);
         padding: var(--spacing-md);
         text-align: center;
         transition: transform 0.4s ease;
@@ -472,34 +471,32 @@
         box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
       }
 
-      /* CSS Generated Gemstones - Abstract representations */
       .gem-visual {
         width: 100px;
         height: 100px;
         margin: 0 auto var(--spacing-md);
-        border-radius: 50%; /* Cabochon feel default */
+        border-radius: 50%;
         position: relative;
         box-shadow: inset -10px -10px 20px rgba(0, 0, 0, 0.2), 5px 10px 15px rgba(0, 0, 0, 0.1);
       }
 
-      /* Specific Stone Styles */
       .gem-ruby {
         background: radial-gradient(circle at 30% 30%, #d64545, #5e0b0b);
       }
       .gem-sapphire {
         background: radial-gradient(circle at 30% 30%, #456bd6, #0b1a5e);
-        border-radius: 15% 15% 40% 40%; /* Cushion cut abstract */
+        border-radius: 15% 15% 40% 40%;
       }
       .gem-emerald {
         background: radial-gradient(circle at 30% 30%, #45d676, #0b5e28);
-        border-radius: 10%; /* Emerald cut feel */
+        border-radius: 10%;
       }
       .gem-spinel {
         background: radial-gradient(circle at 30% 30%, #d64590, #5e0b35);
       }
       .gem-tourmaline {
         background: linear-gradient(135deg, #d68b45, #5e3b0b);
-        border-radius: 30% 30% 30% 30%;
+        border-radius: 30%;
       }
       .gem-diamond {
         background: radial-gradient(circle at 30% 30%, #ffffff, #dcdad5);
@@ -539,7 +536,7 @@
 
       /* APPROACH */
       .approach-section {
-        background-color: #f0ede6; /* Slightly darker than bg-body for contrast */
+        background-color: #f0ede6;
       }
 
       .approach-grid {
@@ -615,7 +612,7 @@
         max-width: 900px;
         margin: 0 auto;
         border: 1px solid rgba(176, 155, 117, 0.2);
-        filter: none; /* Ensure full color map */
+        filter: none;
         opacity: 1;
         transition: none;
       }
@@ -629,13 +626,9 @@
       footer {
         background-color: var(--bg-dark);
         color: #555;
-        padding: var(--spacing-lg) 0;
+        padding: var(--spacing-lg) 0 calc(var(--spacing-lg) + env(safe-area-inset-bottom));
         text-align: center;
         font-size: 0.75rem;
-      }
-
-      footer .container {
-        position: relative; /* for bottom-right credit */
       }
 
       footer p {
@@ -643,21 +636,6 @@
         max-width: 600px;
         margin: 0 auto;
         line-height: 1.6;
-      }
-
-      .footer-logo {
-        height: 68px; /* increased for legibility */
-        width: auto;
-        max-width: 100%;
-        margin: 0 auto var(--spacing-md);
-        display: block;
-      }
-
-      @media (max-width: 768px) {
-        .footer-logo {
-          height: 56px; /* mobile target */
-          margin-bottom: 1.5rem;
-        }
       }
 
       .social-links {
@@ -683,36 +661,45 @@
         font-style: italic;
       }
 
+      /* ✅ FIX: keep credit in normal flow (no absolute positioning = no iOS glitches) */
       .footer-credit {
-        position: absolute;
-        right: 24px;
-        bottom: 16px;
-        font-size: 0.68rem;
-        color: #555;
-        line-height: 1;
-        white-space: nowrap;
+        margin-top: 14px;
+        font-size: 0.72rem;
+        line-height: 1.2;
+        opacity: 0.9;
+
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 6px;
+
+        width: 100%;
+        overflow-wrap: anywhere;
       }
 
       .footer-credit a {
         color: inherit;
         text-decoration: none;
-        border-bottom: 1px solid transparent;
+        border-bottom: 1px solid rgba(176, 155, 117, 0.35);
+        padding-bottom: 1px;
         transition: border-color 0.25s ease, color 0.25s ease;
       }
 
       .footer-credit a:hover {
         color: var(--text-gold);
-        border-bottom-color: rgba(176, 155, 117, 0.55);
+        border-bottom-color: rgba(176, 155, 117, 0.75);
       }
 
-      @media (max-width: 768px) {
+      @media (max-width: 520px) {
         .footer-credit {
-          right: 14px;
-          bottom: 12px;
+          justify-content: center;
+          text-align: center;
+          margin-top: 16px;
         }
       }
     </style>
   </head>
+
   <body>
     <!-- NAVIGATION -->
     <header id="header">
@@ -753,7 +740,7 @@
 
     <div class="mobile-menu" id="mobileMenu">
       <a href="#family" class="menu-link">The Family</a>
-      <a href="#materials" class="menu-link">Colletion</a>
+      <a href="#materials" class="menu-link">Collection</a>
       <a
         href="https://linktr.ee/ratnashree"
         target="_blank"
@@ -794,7 +781,7 @@
         </div>
       </section>
 
-      <!-- CURATED SELECTION (Moved up as requested) -->
+      <!-- CURATED SELECTION -->
       <section id="selection" class="section-padding collection-section">
         <div class="container fade-in">
           <div class="text-center">
@@ -803,7 +790,6 @@
           </div>
 
           <div class="gem-grid">
-            <!-- Item 1 -->
             <div class="gem-card">
               <div class="gem-visual gem-ruby"></div>
               <h3 class="gem-title">Oval Ruby</h3>
@@ -814,7 +800,6 @@
               <a href="#contact" class="gem-link">Inquire Privately</a>
             </div>
 
-            <!-- Item 2 -->
             <div class="gem-card">
               <div class="gem-visual gem-sapphire"></div>
               <h3 class="gem-title">Cushion Sapphire</h3>
@@ -825,7 +810,6 @@
               <a href="#contact" class="gem-link">Inquire Privately</a>
             </div>
 
-            <!-- Item 3 -->
             <div class="gem-card">
               <div class="gem-visual gem-emerald"></div>
               <h3 class="gem-title">Step-Cut Emerald</h3>
@@ -836,7 +820,6 @@
               <a href="#contact" class="gem-link">Inquire Privately</a>
             </div>
 
-            <!-- Item 4 -->
             <div class="gem-card">
               <div class="gem-visual gem-spinel"></div>
               <h3 class="gem-title">Mahenge Spinel</h3>
@@ -877,7 +860,7 @@
         </div>
       </section>
 
-      <!-- MATERIALS (Renamed from Stones) -->
+      <!-- MATERIALS -->
       <section id="materials" class="section-padding stones-section">
         <div class="container fade-in">
           <div class="text-center" style="max-width: 600px; margin: 0 auto var(--spacing-lg)">
