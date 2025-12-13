@@ -1,954 +1,1097 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Ratna Shree. A private family collection of exceptional natural gemstones. Sourcing rough and cut stones with integrity and discretion.">
-    <meta property="og:title" content="Ratna Shree | Private Gemstone Merchant">
-    <meta property="og:description" content="Sourcing exceptional natural gemstones through private relationship and long-term trust.">
-    <meta property="og:type" content="website">
-    <meta name="theme-color" content="#1c1b1a">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ratna Shree. A private family collection of exceptional natural gemstones. Sourcing rough and cut stones with integrity and discretion."
+    />
+    <meta property="og:title" content="Ratna Shree | Private Gemstone Merchant" />
+    <meta
+      property="og:description"
+      content="Sourcing exceptional natural gemstones through private relationship and long-term trust."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#1c1b1a" />
     <title>Ratna Shree | Private Gemstone Merchant</title>
-    
+
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Lato:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- Inline SVG Favicon -->
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><path d=%22M50 0 L100 50 L50 100 L0 50 Z%22 fill=%22%23b09b75%22/></svg>">
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><path d=%22M50 0 L100 50 L50 100 L0 50 Z%22 fill=%22%23b09b75%22/></svg>"
+    />
 
     <style>
-        /* 
+      /*
          * DESIGN SYSTEM & VARIABLES
          * Refined Palette: Archival Paper, Warm Stone, Muted Gold, Deep Charcoal
          */
-        :root {
-            --bg-body: #f6f4ef; /* Warm archival paper */
-            --bg-card: #fbfaf6; /* Lighter surface for cards */
-            --bg-dark: #1c1b1a;
-            --bg-warm: #2a2522; /* Deep brownish charcoal */
-            --bg-light-accent: #e8e6e1;
-            
-            /* Text colors darkened for readability on light backgrounds */
-            --text-main: #33302e; 
-            --text-muted: #5d5652;
-            --text-light: #dcdad5;
-            --text-gold: #b09b75;
-            
-            --font-heading: 'Cormorant Garamond', serif;
-            --font-body: 'Lato', sans-serif;
-            
-            --spacing-xs: 0.5rem;
-            --spacing-sm: 1rem;
-            --spacing-md: 2rem;
-            --spacing-lg: 4rem;
-            --spacing-xl: 8rem;
-            
-            --container-max: 1100px;
-            --border-thin: 1px solid rgba(176, 155, 117, 0.3);
-            --transition-slow: all 0.6s ease;
-        }
+      :root {
+        --bg-body: #f6f4ef; /* Warm archival paper */
+        --bg-card: #fbfaf6; /* Lighter surface for cards */
+        --bg-dark: #1c1b1a;
+        --bg-warm: #2a2522; /* Deep brownish charcoal */
+        --bg-light-accent: #e8e6e1;
 
-        /* RESET */
-        *, *::before, *::after {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+        /* Text colors darkened for readability on light backgrounds */
+        --text-main: #33302e;
+        --text-muted: #5d5652;
+        --text-light: #dcdad5;
+        --text-gold: #b09b75;
 
-        html {
-            scroll-behavior: smooth;
-            font-size: 16px;
-        }
+        --font-heading: 'Cormorant Garamond', serif;
+        --font-body: 'Lato', sans-serif;
 
-        body {
-            background-color: var(--bg-body);
-            color: var(--text-main);
-            font-family: var(--font-body);
-            font-weight: 400; /* Increased weight for readability */
-            line-height: 1.8; /* Increased line-height */
-            -webkit-font-smoothing: antialiased;
-            overflow-x: hidden;
-            font-size: 1.05rem; /* Slightly larger base size */
-        }
+        --spacing-xs: 0.5rem;
+        --spacing-sm: 1rem;
+        --spacing-md: 2rem;
+        --spacing-lg: 4rem;
+        --spacing-xl: 8rem;
 
-        /* TYPOGRAPHY */
-        h1, h2, h3, h4 {
-            font-family: var(--font-heading);
-            font-weight: 400;
-            color: var(--bg-dark);
-            margin-bottom: var(--spacing-sm);
-        }
+        --container-max: 1100px;
+        --border-thin: 1px solid rgba(176, 155, 117, 0.3);
+        --transition-slow: all 0.6s ease;
+      }
 
-        h1 {
-            font-size: clamp(2.5rem, 5vw, 4.5rem);
-            line-height: 1.1;
-            letter-spacing: -0.02em;
-        }
+      /* RESET */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
 
-        h2 {
-            font-size: clamp(2rem, 4vw, 3rem);
-            color: var(--text-gold);
-            margin-bottom: var(--spacing-md);
-        }
+      html {
+        scroll-behavior: smooth;
+        font-size: 16px;
+      }
 
-        h3 {
-            font-size: 1.5rem;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-        }
+      body {
+        background-color: var(--bg-body);
+        color: var(--text-main);
+        font-family: var(--font-body);
+        font-weight: 400; /* Increased weight for readability */
+        line-height: 1.8; /* Increased line-height */
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+        font-size: 1.05rem; /* Slightly larger base size */
+      }
 
-        p {
-            margin-bottom: var(--spacing-sm);
-            color: var(--text-muted);
-        }
+      /* TYPOGRAPHY */
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: var(--font-heading);
+        font-weight: 400;
+        color: var(--bg-dark);
+        margin-bottom: var(--spacing-sm);
+      }
 
-        .text-light { color: var(--text-light); }
-        .text-gold { color: var(--text-gold); }
-        .text-center { text-align: center; }
-        .italic { font-style: italic; }
+      h1 {
+        font-size: clamp(2.5rem, 5vw, 4.5rem);
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+      }
 
-        /* UTILITIES */
-        .container {
-            width: 90%;
-            max-width: var(--container-max);
-            margin: 0 auto;
-            padding: 0 var(--spacing-sm);
-        }
+      h2 {
+        font-size: clamp(2rem, 4vw, 3rem);
+        color: var(--text-gold);
+        margin-bottom: var(--spacing-md);
+      }
 
-        .section-padding {
-            padding: var(--spacing-xl) 0;
-        }
+      h3 {
+        font-size: 1.5rem;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+      }
 
+      p {
+        margin-bottom: var(--spacing-sm);
+        color: var(--text-muted);
+      }
+
+      .text-light {
+        color: var(--text-light);
+      }
+      .text-gold {
+        color: var(--text-gold);
+      }
+      .text-center {
+        text-align: center;
+      }
+      .italic {
+        font-style: italic;
+      }
+
+      /* UTILITIES */
+      .container {
+        width: 90%;
+        max-width: var(--container-max);
+        margin: 0 auto;
+        padding: 0 var(--spacing-sm);
+      }
+
+      .section-padding {
+        padding: var(--spacing-xl) 0;
+      }
+
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+      }
+
+      @media (min-width: 768px) {
         .grid-2 {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: var(--spacing-lg);
+          grid-template-columns: 1fr 1fr;
         }
+      }
 
-        @media (min-width: 768px) {
-            .grid-2 {
-                grid-template-columns: 1fr 1fr;
-            }
-        }
+      .divider {
+        width: 60px;
+        height: 1px;
+        background-color: var(--text-gold);
+        margin: var(--spacing-md) auto;
+      }
 
-        .divider {
-            width: 60px;
-            height: 1px;
-            background-color: var(--text-gold);
-            margin: var(--spacing-md) auto;
-        }
+      .fade-in {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+      }
 
-        .fade-in {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
-        }
+      .fade-in.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
 
-        .fade-in.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
+      /* BUTTONS */
+      .btn {
+        display: inline-block;
+        padding: 1rem 2rem;
+        border: 1px solid var(--bg-dark);
+        color: var(--bg-dark);
+        text-decoration: none;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        font-size: 0.8rem;
+        transition: var(--transition-slow);
+        margin-top: var(--spacing-sm);
+        cursor: pointer;
+        background: transparent;
+      }
 
-        /* BUTTONS */
-        .btn {
-            display: inline-block;
-            padding: 1rem 2rem;
-            border: 1px solid var(--bg-dark);
-            color: var(--bg-dark);
-            text-decoration: none;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            font-size: 0.8rem;
-            transition: var(--transition-slow);
-            margin-top: var(--spacing-sm);
-            cursor: pointer;
-            background: transparent;
-        }
+      .btn:hover {
+        background-color: var(--bg-dark);
+        color: var(--bg-body);
+      }
 
-        .btn:hover {
-            background-color: var(--bg-dark);
-            color: var(--bg-body);
-        }
+      .btn-gold {
+        border-color: var(--text-gold);
+        color: var(--text-gold);
+      }
 
-        .btn-gold {
-            border-color: var(--text-gold);
-            color: var(--text-gold);
-        }
+      .btn-gold:hover {
+        background-color: var(--text-gold);
+        color: var(--bg-dark);
+      }
 
-        .btn-gold:hover {
-            background-color: var(--text-gold);
-            color: var(--bg-dark);
-        }
+      /* HEADER */
+      header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        padding: var(--spacing-md) 0;
+        z-index: 100;
+        transition: background 0.3s ease, padding 0.3s ease;
+      }
 
-        /* HEADER */
-        header {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            padding: var(--spacing-md) 0;
-            z-index: 100;
-            transition: background 0.3s ease, padding 0.3s ease;
-        }
+      header.scrolled {
+        background-color: rgba(246, 244, 239, 0.95); /* Matches --bg-body */
+        backdrop-filter: blur(5px);
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.03);
+        padding: var(--spacing-sm) 0;
+      }
 
-        header.scrolled {
-            background-color: rgba(246, 244, 239, 0.95); /* Matches --bg-body */
-            backdrop-filter: blur(5px);
-            box-shadow: 0 2px 20px rgba(0,0,0,0.03);
-            padding: var(--spacing-sm) 0;
-        }
+      .nav-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
 
-        .nav-inner {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
+      .logo {
+        font-family: var(--font-heading);
+        font-size: 1.4rem;
+        color: var(--bg-dark);
+        text-decoration: none;
+        letter-spacing: 0.05em;
+        z-index: 102;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 600;
+      }
 
-        .logo {
-            font-family: var(--font-heading);
-            font-size: 1.4rem;
-            color: var(--bg-dark);
-            text-decoration: none;
-            letter-spacing: 0.05em;
-            z-index: 102;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            font-weight: 600;
-        }
+      .logo-img {
+        height: 24px;
+        width: auto;
+      }
 
+      @media (max-width: 768px) {
         .logo-img {
-            height: 24px;
-            width: auto;
+          height: 22px;
         }
-        
-        @media (max-width: 768px) {
-            .logo-img {
-                height: 22px;
-            }
-        }
+      }
 
+      .nav-links {
+        display: none;
+      }
+
+      @media (min-width: 768px) {
         .nav-links {
-            display: none;
+          display: flex;
+          gap: var(--spacing-md);
         }
-
-        @media (min-width: 768px) {
-            .nav-links {
-                display: flex;
-                gap: var(--spacing-md);
-            }
-            .nav-links a {
-                color: var(--bg-dark);
-                text-decoration: none;
-                font-size: 0.85rem;
-                text-transform: uppercase;
-                letter-spacing: 0.1em;
-                transition: color 0.3s ease;
-            }
-            .nav-links a:hover {
-                color: var(--text-gold);
-            }
+        .nav-links a {
+          color: var(--bg-dark);
+          text-decoration: none;
+          font-size: 0.85rem;
+          text-transform: uppercase;
+          letter-spacing: 0.1em;
+          transition: color 0.3s ease;
         }
+        .nav-links a:hover {
+          color: var(--text-gold);
+        }
+      }
 
-        /* Mobile Menu Toggle */
+      /* Mobile Menu Toggle */
+      .mobile-toggle {
+        display: block;
+        cursor: pointer;
+        z-index: 102;
+      }
+      @media (min-width: 768px) {
         .mobile-toggle {
-            display: block;
-            cursor: pointer;
-            z-index: 102;
+          display: none;
         }
-        @media (min-width: 768px) { .mobile-toggle { display: none; } }
-        
-        .mobile-menu {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100vh;
-            background: var(--bg-body);
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            opacity: 0;
-            pointer-events: none;
-            transition: opacity 0.4s ease;
-            z-index: 101;
-        }
-        .mobile-menu.active {
-            opacity: 1;
-            pointer-events: all;
-        }
-        .mobile-menu a {
-            font-family: var(--font-heading);
-            font-size: 2rem;
-            color: var(--bg-dark);
-            margin: var(--spacing-sm);
-            text-decoration: none;
-        }
+      }
 
-        /* HERO */
-        .hero {
-            height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: linear-gradient(135deg, #e8e6e1 0%, #dcdad5 100%);
-            position: relative;
-            overflow: hidden;
-        }
+      .mobile-menu {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background: var(--bg-body);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.4s ease;
+        z-index: 101;
+      }
+      .mobile-menu.active {
+        opacity: 1;
+        pointer-events: all;
+      }
+      .mobile-menu a {
+        font-family: var(--font-heading);
+        font-size: 2rem;
+        color: var(--bg-dark);
+        margin: var(--spacing-sm);
+        text-decoration: none;
+      }
 
-        /* Abstract stone background pattern */
-        .hero::before {
-            content: '';
-            position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: radial-gradient(circle at 50% 50%, rgba(176, 155, 117, 0.05) 0%, transparent 50%);
-            animation: pulse 15s infinite ease-in-out;
-            pointer-events: none;
-        }
+      /* HERO */
+      .hero {
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #e8e6e1 0%, #dcdad5 100%);
+        position: relative;
+        overflow: hidden;
+      }
 
-        @keyframes pulse {
-            0% { transform: scale(1); }
-            50% { transform: scale(1.1); }
-            100% { transform: scale(1); }
-        }
+      /* Abstract stone background pattern */
+      .hero::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: radial-gradient(
+          circle at 50% 50%,
+          rgba(176, 155, 117, 0.05) 0%,
+          transparent 50%
+        );
+        animation: pulse 15s infinite ease-in-out;
+        pointer-events: none;
+      }
 
-        .hero-content {
-            text-align: center;
-            max-width: 700px;
-            padding: var(--spacing-md);
-            position: relative;
-            z-index: 2;
+      @keyframes pulse {
+        0% {
+          transform: scale(1);
         }
+        50% {
+          transform: scale(1.1);
+        }
+        100% {
+          transform: scale(1);
+        }
+      }
 
-        .hero-sub {
-            font-size: 1.1rem;
-            letter-spacing: 0.15em;
-            text-transform: uppercase;
-            margin-bottom: var(--spacing-md);
-            color: var(--text-muted);
-            display: block;
-        }
+      .hero-content {
+        text-align: center;
+        max-width: 700px;
+        padding: var(--spacing-md);
+        position: relative;
+        z-index: 2;
+      }
 
-        .hero-actions {
-            margin-top: var(--spacing-md);
-            display: flex;
-            gap: var(--spacing-sm);
-            justify-content: center;
-            flex-wrap: wrap;
-        }
+      .hero-sub {
+        font-size: 1.1rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        margin-bottom: var(--spacing-md);
+        color: var(--text-muted);
+        display: block;
+      }
 
-        /* FAMILY SECTION */
-        .family-section {
-            background-color: var(--bg-body);
-        }
+      .hero-actions {
+        margin-top: var(--spacing-md);
+        display: flex;
+        gap: var(--spacing-sm);
+        justify-content: center;
+        flex-wrap: wrap;
+      }
 
-        .drop-cap {
-            float: left;
-            font-family: var(--font-heading);
-            font-size: 4rem;
-            line-height: 0.8;
-            padding-right: 0.5rem;
-            color: var(--text-gold);
-        }
+      /* FAMILY SECTION */
+      .family-section {
+        background-color: var(--bg-body);
+      }
 
-        /* STONES/MATERIALS SECTION */
-        .stones-section {
-            background-color: var(--bg-warm);
-            color: var(--text-light);
-        }
-        
-        .stones-section p {
-            color: #a8a4a0;
-        }
-        
-        /* Ensure readability on dark background */
-        .stones-section .category-desc {
-            opacity: 0.9;
-            font-weight: 300;
-        }
+      .drop-cap {
+        float: left;
+        font-family: var(--font-heading);
+        font-size: 4rem;
+        line-height: 0.8;
+        padding-right: 0.5rem;
+        color: var(--text-gold);
+      }
 
-        .category-list {
-            list-style: none;
-            margin-top: var(--spacing-md);
-        }
+      /* STONES/MATERIALS SECTION */
+      .stones-section {
+        background-color: var(--bg-warm);
+        color: var(--text-light);
+      }
 
+      .stones-section p {
+        color: #a8a4a0;
+      }
+
+      /* Ensure readability on dark background */
+      .stones-section .category-desc {
+        opacity: 0.9;
+        font-weight: 300;
+      }
+
+      .category-list {
+        list-style: none;
+        margin-top: var(--spacing-md);
+      }
+
+      .category-item {
+        padding: var(--spacing-md) 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        display: flex;
+        flex-direction: column;
+      }
+
+      .category-item:last-child {
+        border-bottom: none;
+      }
+
+      .category-name {
+        font-family: var(--font-heading);
+        font-size: 1.8rem;
+        color: var(--text-gold);
+        margin-bottom: 0.5rem;
+      }
+
+      @media (min-width: 768px) {
         .category-item {
-            padding: var(--spacing-md) 0;
-            border-bottom: 1px solid rgba(255,255,255,0.1);
-            display: flex;
-            flex-direction: column;
+          flex-direction: row;
+          justify-content: space-between;
+          align-items: baseline;
         }
+        .category-desc {
+          max-width: 60%;
+          text-align: right;
+        }
+      }
 
-        .category-item:last-child {
-            border-bottom: none;
-        }
+      /* CURATED SELECTION */
+      .collection-section {
+        background-color: var(--bg-body);
+      }
 
-        .category-name {
-            font-family: var(--font-heading);
-            font-size: 1.8rem;
-            color: var(--text-gold);
-            margin-bottom: 0.5rem;
-        }
+      .gem-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: var(--spacing-md);
+        margin-top: var(--spacing-lg);
+      }
 
-        @media (min-width: 768px) {
-            .category-item {
-                flex-direction: row;
-                justify-content: space-between;
-                align-items: baseline;
-            }
-            .category-desc {
-                max-width: 60%;
-                text-align: right;
-            }
-        }
+      .gem-card {
+        background: var(--bg-card); /* Specific card background */
+        padding: var(--spacing-md);
+        text-align: center;
+        transition: transform 0.4s ease;
+        border: 1px solid rgba(0, 0, 0, 0.03);
+      }
 
-        /* CURATED SELECTION */
-        .collection-section {
-            background-color: var(--bg-body);
-        }
+      .gem-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+      }
 
-        .gem-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: var(--spacing-md);
-            margin-top: var(--spacing-lg);
-        }
+      /* CSS Generated Gemstones - Abstract representations */
+      .gem-visual {
+        width: 100px;
+        height: 100px;
+        margin: 0 auto var(--spacing-md);
+        border-radius: 50%; /* Cabochon feel default */
+        position: relative;
+        box-shadow: inset -10px -10px 20px rgba(0, 0, 0, 0.2), 5px 10px 15px rgba(0, 0, 0, 0.1);
+      }
 
-        .gem-card {
-            background: var(--bg-card); /* Specific card background */
-            padding: var(--spacing-md);
-            text-align: center;
-            transition: transform 0.4s ease;
-            border: 1px solid rgba(0,0,0,0.03);
-        }
+      /* Specific Stone Styles */
+      .gem-ruby {
+        background: radial-gradient(circle at 30% 30%, #d64545, #5e0b0b);
+      }
+      .gem-sapphire {
+        background: radial-gradient(circle at 30% 30%, #456bd6, #0b1a5e);
+        border-radius: 15% 15% 40% 40%; /* Cushion cut abstract */
+      }
+      .gem-emerald {
+        background: radial-gradient(circle at 30% 30%, #45d676, #0b5e28);
+        border-radius: 10%; /* Emerald cut feel */
+      }
+      .gem-spinel {
+        background: radial-gradient(circle at 30% 30%, #d64590, #5e0b35);
+      }
+      .gem-tourmaline {
+        background: linear-gradient(135deg, #d68b45, #5e3b0b);
+        border-radius: 30% 30% 30% 30%;
+      }
+      .gem-diamond {
+        background: radial-gradient(circle at 30% 30%, #ffffff, #dcdad5);
+        border-radius: 50%;
+      }
 
-        .gem-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
-        }
+      .gem-title {
+        font-family: var(--font-heading);
+        font-size: 1.4rem;
+        color: var(--bg-dark);
+        margin-bottom: 0.2rem;
+      }
 
-        /* CSS Generated Gemstones - Abstract representations */
-        .gem-visual {
-            width: 100px;
-            height: 100px;
-            margin: 0 auto var(--spacing-md);
-            border-radius: 50%; /* Cabochon feel default */
-            position: relative;
-            box-shadow: inset -10px -10px 20px rgba(0,0,0,0.2), 5px 10px 15px rgba(0,0,0,0.1);
-        }
+      .gem-origin {
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--text-gold);
+        margin-bottom: var(--spacing-sm);
+        display: block;
+      }
 
-        /* Specific Stone Styles */
-        .gem-ruby {
-            background: radial-gradient(circle at 30% 30%, #d64545, #5e0b0b);
-        }
-        .gem-sapphire {
-            background: radial-gradient(circle at 30% 30%, #456bd6, #0b1a5e);
-            border-radius: 15% 15% 40% 40%; /* Cushion cut abstract */
-        }
-        .gem-emerald {
-            background: radial-gradient(circle at 30% 30%, #45d676, #0b5e28);
-            border-radius: 10%; /* Emerald cut feel */
-        }
-        .gem-spinel {
-            background: radial-gradient(circle at 30% 30%, #d64590, #5e0b35);
-        }
-        .gem-tourmaline {
-            background: linear-gradient(135deg, #d68b45, #5e3b0b);
-            border-radius: 30% 30% 30% 30%;
-        }
-        .gem-diamond {
-             background: radial-gradient(circle at 30% 30%, #ffffff, #dcdad5);
-             border-radius: 50%;
-        }
+      .gem-link {
+        display: inline-block;
+        margin-top: var(--spacing-sm);
+        font-size: 0.8rem;
+        text-decoration: none;
+        color: var(--text-muted);
+        border-bottom: 1px solid transparent;
+        transition: border-color 0.3s;
+      }
 
-        .gem-title {
-            font-family: var(--font-heading);
-            font-size: 1.4rem;
-            color: var(--bg-dark);
-            margin-bottom: 0.2rem;
-        }
+      .gem-link:hover {
+        color: var(--bg-dark);
+        border-color: var(--bg-dark);
+      }
 
-        .gem-origin {
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: var(--text-gold);
-            margin-bottom: var(--spacing-sm);
-            display: block;
-        }
+      /* APPROACH */
+      .approach-section {
+        background-color: #f0ede6; /* Slightly darker than bg-body for contrast */
+      }
 
-        .gem-link {
-            display: inline-block;
-            margin-top: var(--spacing-sm);
-            font-size: 0.8rem;
-            text-decoration: none;
-            color: var(--text-muted);
-            border-bottom: 1px solid transparent;
-            transition: border-color 0.3s;
-        }
-
-        .gem-link:hover {
-            color: var(--bg-dark);
-            border-color: var(--bg-dark);
-        }
-
-        /* APPROACH */
-        .approach-section {
-            background-color: #f0ede6; /* Slightly darker than bg-body for contrast */
-        }
-
+      .approach-grid {
+        display: grid;
+        gap: var(--spacing-lg);
+      }
+      @media (min-width: 768px) {
         .approach-grid {
-            display: grid;
-            gap: var(--spacing-lg);
+          grid-template-columns: repeat(3, 1fr);
         }
-        @media(min-width: 768px) {
-            .approach-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
-        }
-        
-        .approach-item h4 {
-            font-size: 1.2rem;
-            color: var(--text-gold);
-        }
+      }
 
-        /* WORKING TOGETHER */
-        .working-section {
-            background-color: var(--bg-warm);
-            color: var(--text-light);
-            text-align: center;
-        }
+      .approach-item h4 {
+        font-size: 1.2rem;
+        color: var(--text-gold);
+      }
 
-        .working-section p {
-            color: #a8a4a0;
-            max-width: 600px;
-            margin: 0 auto var(--spacing-md);
-        }
+      /* WORKING TOGETHER */
+      .working-section {
+        background-color: var(--bg-warm);
+        color: var(--text-light);
+        text-align: center;
+      }
 
-        /* CONTACT */
-        .contact-section {
-            padding-bottom: var(--spacing-xl);
-            text-align: center;
-        }
+      .working-section p {
+        color: #a8a4a0;
+        max-width: 600px;
+        margin: 0 auto var(--spacing-md);
+      }
 
-        .contact-links {
-            display: flex;
-            flex-direction: column;
-            gap: var(--spacing-sm);
-            align-items: center;
-            margin-top: var(--spacing-md);
-            margin-bottom: var(--spacing-lg);
-        }
+      /* CONTACT */
+      .contact-section {
+        padding-bottom: var(--spacing-xl);
+        text-align: center;
+      }
 
-        .contact-link {
-            color: var(--bg-dark);
-            text-decoration: none;
-            font-size: 1.1rem;
-            font-family: var(--font-heading);
-            border-bottom: 1px solid var(--text-gold);
-            padding-bottom: 2px;
-        }
-        
-        .contact-link.wa {
-             color: var(--text-muted);
-             font-family: var(--font-body);
-             font-size: 1rem;
-             border: none;
-             display: flex;
-             align-items: center;
-             gap: 8px;
-        }
-        
-        .wa-icon {
-            width: 18px;
-            height: 18px;
-            fill: currentColor;
-        }
+      .contact-links {
+        display: flex;
+        flex-direction: column;
+        gap: var(--spacing-sm);
+        align-items: center;
+        margin-top: var(--spacing-md);
+        margin-bottom: var(--spacing-lg);
+      }
 
-        .map-container {
-            width: 100%;
-            max-width: 900px;
-            margin: 0 auto;
-            border: 1px solid rgba(176, 155, 117, 0.2);
-            filter: none; /* Ensure full color map */
-            opacity: 1;
-            transition: none;
-        }
+      .contact-link {
+        color: var(--bg-dark);
+        text-decoration: none;
+        font-size: 1.1rem;
+        font-family: var(--font-heading);
+        border-bottom: 1px solid var(--text-gold);
+        padding-bottom: 2px;
+      }
 
-        .map-container iframe {
-            width: 100%;
-            display: block;
-        }
+      .contact-link.wa {
+        color: var(--text-muted);
+        font-family: var(--font-body);
+        font-size: 1rem;
+        border: none;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
 
-        /* FOOTER */
-        footer {
-            background-color: var(--bg-dark);
-            color: #555;
-            padding: var(--spacing-lg) 0;
-            text-align: center;
-            font-size: 0.75rem;
-        }
+      .wa-icon {
+        width: 18px;
+        height: 18px;
+        fill: currentColor;
+      }
 
-        footer .container {
-            position: relative; /* for bottom-right credit */
-        }
+      .map-container {
+        width: 100%;
+        max-width: 900px;
+        margin: 0 auto;
+        border: 1px solid rgba(176, 155, 117, 0.2);
+        filter: none; /* Ensure full color map */
+        opacity: 1;
+        transition: none;
+      }
 
-        footer p {
-            color: #555;
-            max-width: 600px;
-            margin: 0 auto;
-            line-height: 1.6;
-        }
-        
+      .map-container iframe {
+        width: 100%;
+        display: block;
+      }
+
+      /* FOOTER */
+      footer {
+        background-color: var(--bg-dark);
+        color: #555;
+        padding: var(--spacing-lg) 0;
+        text-align: center;
+        font-size: 0.75rem;
+      }
+
+      footer .container {
+        position: relative; /* for bottom-right credit */
+      }
+
+      footer p {
+        color: #555;
+        max-width: 600px;
+        margin: 0 auto;
+        line-height: 1.6;
+      }
+
+      .footer-logo {
+        height: 68px; /* increased for legibility */
+        width: auto;
+        max-width: 100%;
+        margin: 0 auto var(--spacing-md);
+        display: block;
+      }
+
+      @media (max-width: 768px) {
         .footer-logo {
-            height: 68px; /* increased for legibility */
-            width: auto;
-            max-width: 100%;
-            margin: 0 auto var(--spacing-md);
-            display: block;
+          height: 56px; /* mobile target */
+          margin-bottom: 1.5rem;
         }
+      }
 
-        @media (max-width: 768px) {
-            .footer-logo {
-                height: 56px; /* mobile target */
-                margin-bottom: 1.5rem;
-            }
-        }
+      .social-links {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+        margin-bottom: var(--spacing-md);
+      }
 
-        .social-links {
-            display: flex;
-            justify-content: center;
-            gap: 16px;
-            margin-bottom: var(--spacing-md);
-        }
-        
-        .social-icon {
-            width: 20px;
-            height: 20px;
-            fill: #555;
-            transition: fill 0.3s ease;
-        }
-        
-        .social-icon:hover {
-            fill: var(--text-gold);
-        }
-        
-        .disclaimer {
-            margin-top: var(--spacing-sm);
-            font-style: italic;
-        }
+      .social-icon {
+        width: 20px;
+        height: 20px;
+        fill: #555;
+        transition: fill 0.3s ease;
+      }
 
+      .social-icon:hover {
+        fill: var(--text-gold);
+      }
+
+      .disclaimer {
+        margin-top: var(--spacing-sm);
+        font-style: italic;
+      }
+
+      .footer-credit {
+        position: absolute;
+        right: 24px;
+        bottom: 16px;
+        font-size: 0.68rem;
+        color: #555;
+        line-height: 1;
+        white-space: nowrap;
+      }
+
+      .footer-credit a {
+        color: inherit;
+        text-decoration: none;
+        border-bottom: 1px solid transparent;
+        transition: border-color 0.25s ease, color 0.25s ease;
+      }
+
+      .footer-credit a:hover {
+        color: var(--text-gold);
+        border-bottom-color: rgba(176, 155, 117, 0.55);
+      }
+
+      @media (max-width: 768px) {
         .footer-credit {
-            position: absolute;
-            right: 24px;
-            bottom: 16px;
-            font-size: 0.68rem;
-            color: #555;
-            line-height: 1;
-            white-space: nowrap;
+          right: 14px;
+          bottom: 12px;
         }
-
-        .footer-credit a {
-            color: inherit;
-            text-decoration: none;
-            border-bottom: 1px solid transparent;
-            transition: border-color 0.25s ease, color 0.25s ease;
-        }
-
-        .footer-credit a:hover {
-            color: var(--text-gold);
-            border-bottom-color: rgba(176, 155, 117, 0.55);
-        }
-
-        @media (max-width: 768px) {
-            .footer-credit {
-                right: 14px;
-                bottom: 12px;
-            }
-        }
+      }
     </style>
-</head>
-<body>
-
+  </head>
+  <body>
     <!-- NAVIGATION -->
     <header id="header">
-        <div class="container nav-inner">
-            <a href="#" class="logo">
-                <img src="https://raw.githubusercontent.com/aromazla22/ratnashree/main/assets/Logo.png" alt="RATNA SHREE" class="logo-img">
-                RATNA SHREE
-            </a>
-            
-            <nav class="nav-links">
-                <a href="#family">The Family</a>
-                <a href="#materials">Collection</a>
-                <a href="https://linktr.ee/ratnashree" target="_blank" rel="noopener noreferrer">Contact</a>
-            </nav>
+      <div class="container nav-inner">
+        <a href="#" class="logo">
+          <img
+            src="https://raw.githubusercontent.com/aromazla22/ratnashree/main/assets/Logo.png"
+            alt="RATNA SHREE"
+            class="logo-img"
+          />
+          RATNA SHREE
+        </a>
 
-            <div class="mobile-toggle" aria-label="Menu">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
-                    <line x1="3" y1="12" x2="21" y2="12"></line>
-                    <line x1="3" y1="6" x2="21" y2="6"></line>
-                    <line x1="3" y1="18" x2="21" y2="18"></line>
-                </svg>
-            </div>
+        <nav class="nav-links">
+          <a href="#family">The Family</a>
+          <a href="#materials">Collection</a>
+          <a href="https://linktr.ee/ratnashree" target="_blank" rel="noopener noreferrer"
+            >Contact</a
+          >
+        </nav>
+
+        <div class="mobile-toggle" aria-label="Menu">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1"
+          >
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
         </div>
+      </div>
     </header>
 
     <div class="mobile-menu" id="mobileMenu">
-        <a href="#family" class="menu-link">The Family</a>
-        <a href="#materials" class="menu-link">Colletion</a>
-        <a href="https://linktr.ee/ratnashree" target="_blank" rel="noopener noreferrer" class="menu-link">Contact</a>
-        <div class="mobile-close" style="margin-top: 2rem; cursor: pointer;">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
-                <line x1="18" y1="6" x2="6" y2="18"></line>
-                <line x1="6" y1="6" x2="18" y2="18"></line>
-            </svg>
-        </div>
+      <a href="#family" class="menu-link">The Family</a>
+      <a href="#materials" class="menu-link">Colletion</a>
+      <a
+        href="https://linktr.ee/ratnashree"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="menu-link"
+        >Contact</a
+      >
+      <div class="mobile-close" style="margin-top: 2rem; cursor: pointer">
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1"
+        >
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </div>
     </div>
 
     <main>
-        <!-- HERO -->
-        <section class="hero">
-            <div class="hero-content fade-in">
-                <span class="hero-sub">Jaipur • Since 1952</span>
-                <h1>The Quiet Pursuit<br>of Rarity</h1>
-                <div class="divider"></div>
-                <p>A family tradition of sourcing exceptional, unheated gemstones for private collectors and jewellers.</p>
-                <div class="hero-actions">
-                    <a href="#selection" class="btn">Request Availability</a>
-                    <a href="#contact" class="btn btn-gold">Contact the Family</a>
-                </div>
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-content fade-in">
+          <span class="hero-sub">Jaipur • Since 1952</span>
+          <h1>The Quiet Pursuit<br />of Rarity</h1>
+          <div class="divider"></div>
+          <p>
+            A family tradition of sourcing exceptional, unheated gemstones for private collectors
+            and jewellers.
+          </p>
+          <div class="hero-actions">
+            <a href="#selection" class="btn">Request Availability</a>
+            <a href="#contact" class="btn btn-gold">Contact the Family</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CURATED SELECTION (Moved up as requested) -->
+      <section id="selection" class="section-padding collection-section">
+        <div class="container fade-in">
+          <div class="text-center">
+            <h2>Curated Selection</h2>
+            <p>A glimpse of our current holdings. Availability changes privately.</p>
+          </div>
+
+          <div class="gem-grid">
+            <!-- Item 1 -->
+            <div class="gem-card">
+              <div class="gem-visual gem-ruby"></div>
+              <h3 class="gem-title">Oval Ruby</h3>
+              <span class="gem-origin">Mozambique • 2.04 ct</span>
+              <p style="font-size: 0.95rem">
+                Unheated. Vivid red with slight silk visible under loupe. Traditional mixed cut.
+              </p>
+              <a href="#contact" class="gem-link">Inquire Privately</a>
             </div>
-        </section>
 
-        <!-- CURATED SELECTION (Moved up as requested) -->
-        <section id="selection" class="section-padding collection-section">
-            <div class="container fade-in">
-                <div class="text-center">
-                    <h2>Curated Selection</h2>
-                    <p>A glimpse of our current holdings. Availability changes privately.</p>
-                </div>
-
-                <div class="gem-grid">
-                    <!-- Item 1 -->
-                    <div class="gem-card">
-                        <div class="gem-visual gem-ruby"></div>
-                        <h3 class="gem-title">Oval Ruby</h3>
-                        <span class="gem-origin">Mozambique • 2.04 ct</span>
-                        <p style="font-size: 0.95rem;">Unheated. Vivid red with slight silk visible under loupe. Traditional mixed cut.</p>
-                        <a href="#contact" class="gem-link">Inquire Privately</a>
-                    </div>
-
-                    <!-- Item 2 -->
-                    <div class="gem-card">
-                        <div class="gem-visual gem-sapphire"></div>
-                        <h3 class="gem-title">Cushion Sapphire</h3>
-                        <span class="gem-origin">Sri Lanka • 3.15 ct</span>
-                        <p style="font-size: 0.95rem;">Unheated. Royal blue, exceptional clarity. Perfect transparency.</p>
-                        <a href="#contact" class="gem-link">Inquire Privately</a>
-                    </div>
-
-                    <!-- Item 3 -->
-                    <div class="gem-card">
-                        <div class="gem-visual gem-emerald"></div>
-                        <h3 class="gem-title">Step-Cut Emerald</h3>
-                        <span class="gem-origin">Zambia • 1.85 ct</span>
-                        <p style="font-size: 0.95rem;">Minor oil. Deep bluish-green saturation. Jardin is evenly distributed.</p>
-                        <a href="#contact" class="gem-link">Inquire Privately</a>
-                    </div>
-
-                    <!-- Item 4 -->
-                    <div class="gem-card">
-                        <div class="gem-visual gem-spinel"></div>
-                        <h3 class="gem-title">Mahenge Spinel</h3>
-                        <span class="gem-origin">Tanzania • 1.40 ct</span>
-                        <p style="font-size: 0.95rem;">Neon pink-orange. Eye clean. No treatment standard for type.</p>
-                        <a href="#contact" class="gem-link">Inquire Privately</a>
-                    </div>
-                </div>
+            <!-- Item 2 -->
+            <div class="gem-card">
+              <div class="gem-visual gem-sapphire"></div>
+              <h3 class="gem-title">Cushion Sapphire</h3>
+              <span class="gem-origin">Sri Lanka • 3.15 ct</span>
+              <p style="font-size: 0.95rem">
+                Unheated. Royal blue, exceptional clarity. Perfect transparency.
+              </p>
+              <a href="#contact" class="gem-link">Inquire Privately</a>
             </div>
-        </section>
 
-        <!-- THE FAMILY -->
-        <section id="family" class="section-padding family-section">
-            <div class="container">
-                <div class="grid-2 fade-in">
-                    <div>
-                        <h2>Guardians of the Trade</h2>
-                    </div>
-                    <div>
-                        <p><span class="drop-cap">F</span>or three generations, the Ratna Shree family has operated from a quiet office within the walled city of Jaipur. We believe that the true value of a gemstone lies not in its market price, but in its character—the specific way it holds light, its geological memory, and its integrity.</p>
-                        <p>We are not a retail brand. We are merchants and custodians. Our relationships with miners in Mogok, Sri Lanka, and Mozambique allow us to secure stones that rarely reach the open market. We inspect thousands to select one.</p>
-                        <p class="italic" style="margin-top: 2rem; color: var(--text-gold);">Trust is our only currency.</p>
-                    </div>
-                </div>
+            <!-- Item 3 -->
+            <div class="gem-card">
+              <div class="gem-visual gem-emerald"></div>
+              <h3 class="gem-title">Step-Cut Emerald</h3>
+              <span class="gem-origin">Zambia • 1.85 ct</span>
+              <p style="font-size: 0.95rem">
+                Minor oil. Deep bluish-green saturation. Jardin is evenly distributed.
+              </p>
+              <a href="#contact" class="gem-link">Inquire Privately</a>
             </div>
-        </section>
 
-        <!-- MATERIALS (Renamed from Stones) -->
-        <section id="materials" class="section-padding stones-section">
-            <div class="container fade-in">
-                <div class="text-center" style="max-width: 600px; margin: 0 auto var(--spacing-lg);">
-                    <h2 class="text-light">Material Focus</h2>
-                    <p>We specialize in the "Big Three" colored stones and select rare semi-precious varieties. We privilege unheated, untreated material above all else.</p>
-                </div>
-
-                <ul class="category-list">
-                    <li class="category-item">
-                        <span class="category-name">Corundum</span>
-                        <span class="category-desc">Ruby & Sapphire. Specifically seeking unheated Pigeon Blood Rubies from Burma and Cornflower Blue Sapphires from Kashmir and Ceylon.</span>
-                    </li>
-                    <li class="category-item">
-                        <span class="category-name">Beryl</span>
-                        <span class="category-desc">Emeralds. Focused on high-crystal Colombian material (Muzo, Chivor) and vibrant Zambian rough with minimal oil enhancement.</span>
-                    </li>
-                    <li class="category-item">
-                        <span class="category-name">Spinel</span>
-                        <span class="category-desc">The historic stone of emperors. We collect neon pinks and deep reds from Mahenge and Mogok, celebrated for their natural brilliance.</span>
-                    </li>
-                    <li class="category-item">
-                        <span class="category-name">Tourmaline</span>
-                        <span class="category-desc">Paraiba and Rubellite. Sourcing stones with exceptional saturation and open axes that maximize light return.</span>
-                    </li>
-                </ul>
+            <!-- Item 4 -->
+            <div class="gem-card">
+              <div class="gem-visual gem-spinel"></div>
+              <h3 class="gem-title">Mahenge Spinel</h3>
+              <span class="gem-origin">Tanzania • 1.40 ct</span>
+              <p style="font-size: 0.95rem">
+                Neon pink-orange. Eye clean. No treatment standard for type.
+              </p>
+              <a href="#contact" class="gem-link">Inquire Privately</a>
             </div>
-        </section>
+          </div>
+        </div>
+      </section>
 
-        <!-- OUR APPROACH -->
-        <section id="approach" class="section-padding approach-section">
-            <div class="container fade-in">
-                <div class="text-center" style="margin-bottom: var(--spacing-lg);">
-                    <h2>Our Standard</h2>
-                </div>
-                <div class="approach-grid">
-                    <div class="approach-item">
-                        <h4>Sourcing Philosophy</h4>
-                        <p>We buy close to the mine. By bypassing aggregated markets, we ensure provenance and pay fair value to the source communities.</p>
-                    </div>
-                    <div class="approach-item">
-                        <h4>Transparency</h4>
-                        <p>Every internal inclusion is disclosed. We believe imperfections are the fingerprint of nature. We provide loupe videos for every inquiry.</p>
-                    </div>
-                    <div class="approach-item">
-                        <h4>Certification</h4>
-                        <p>All investment-grade stones are accompanied by reports from GIA, GRS, or Lotus Gemology confirming identity and treatment status.</p>
-                    </div>
-                </div>
+      <!-- THE FAMILY -->
+      <section id="family" class="section-padding family-section">
+        <div class="container">
+          <div class="grid-2 fade-in">
+            <div>
+              <h2>Guardians of the Trade</h2>
             </div>
-        </section>
-
-        <!-- WORKING TOGETHER -->
-        <section class="section-padding working-section">
-            <div class="container fade-in">
-                <h2 class="text-light">Working Together</h2>
-                <div class="divider"></div>
-                <p>We do not maintain a public cart. If you seek a specific stone or wish to view a piece from our collection, we invite you to start a conversation.</p>
-                <p>We ship securely worldwide via Brinks or Malca-Amit.</p>
-                <br>
-                <a href="#contact" class="btn btn-gold">Start a Conversation</a>
+            <div>
+              <p>
+                <span class="drop-cap">F</span>or three generations, the Ratna Shree family has
+                operated from a quiet office within the walled city of Jaipur. We believe that the
+                true value of a gemstone lies not in its market price, but in its character—the
+                specific way it holds light, its geological memory, and its integrity.
+              </p>
+              <p>
+                We are not a retail brand. We are merchants and custodians. Our relationships with
+                miners in Mogok, Sri Lanka, and Mozambique allow us to secure stones that rarely
+                reach the open market. We inspect thousands to select one.
+              </p>
+              <p class="italic" style="margin-top: 2rem; color: var(--text-gold)">
+                Trust is our only currency.
+              </p>
             </div>
-        </section>
+          </div>
+        </div>
+      </section>
 
-        <!-- CONTACT & LOCATION -->
-        <section id="contact" class="section-padding contact-section">
-            <div class="container fade-in">
-                <h2>Ratna Shree</h2>
-                <p>Jaipur, Rajasthan, India</p>
-                
-                <div class="contact-links">
-                    <a href="mailto:contactus@theratnashree.com" class="contact-link">contactus@theratnashree.com</a>
-                    
-                    <a href="https://api.whatsapp.com/send?phone=917007708339" class="contact-link wa">
-                        <svg class="wa-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-                        WhatsApp Inquiries
-                    </a>
-                </div>
+      <!-- MATERIALS (Renamed from Stones) -->
+      <section id="materials" class="section-padding stones-section">
+        <div class="container fade-in">
+          <div class="text-center" style="max-width: 600px; margin: 0 auto var(--spacing-lg)">
+            <h2 class="text-light">Material Focus</h2>
+            <p>
+              We specialize in the "Big Three" colored stones and select rare semi-precious
+              varieties. We privilege unheated, untreated material above all else.
+            </p>
+          </div>
 
-                <div class="map-container">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1208729.6520645265!2d81.80580508981829!3d25.691872767109615!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399acacd15cd8f3b%3A0x7c6fcb262e62017!2sRatna%20Shree%20-%20The%20Best%20Precious%20Gemstones%20Store%20in%20Prayagraj!5e1!3m2!1sen!2ses!4v1765548873705!5m2!1sen!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                </div>
+          <ul class="category-list">
+            <li class="category-item">
+              <span class="category-name">Corundum</span>
+              <span class="category-desc"
+                >Ruby & Sapphire. Specifically seeking unheated Pigeon Blood Rubies from Burma and
+                Cornflower Blue Sapphires from Kashmir and Ceylon.</span
+              >
+            </li>
+            <li class="category-item">
+              <span class="category-name">Beryl</span>
+              <span class="category-desc"
+                >Emeralds. Focused on high-crystal Colombian material (Muzo, Chivor) and vibrant
+                Zambian rough with minimal oil enhancement.</span
+              >
+            </li>
+            <li class="category-item">
+              <span class="category-name">Spinel</span>
+              <span class="category-desc"
+                >The historic stone of emperors. We collect neon pinks and deep reds from Mahenge
+                and Mogok, celebrated for their natural brilliance.</span
+              >
+            </li>
+            <li class="category-item">
+              <span class="category-name">Tourmaline</span>
+              <span class="category-desc"
+                >Paraiba and Rubellite. Sourcing stones with exceptional saturation and open axes
+                that maximize light return.</span
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- OUR APPROACH -->
+      <section id="approach" class="section-padding approach-section">
+        <div class="container fade-in">
+          <div class="text-center" style="margin-bottom: var(--spacing-lg)">
+            <h2>Our Standard</h2>
+          </div>
+          <div class="approach-grid">
+            <div class="approach-item">
+              <h4>Sourcing Philosophy</h4>
+              <p>
+                We buy close to the mine. By bypassing aggregated markets, we ensure provenance and
+                pay fair value to the source communities.
+              </p>
             </div>
-        </section>
+            <div class="approach-item">
+              <h4>Transparency</h4>
+              <p>
+                Every internal inclusion is disclosed. We believe imperfections are the fingerprint
+                of nature. We provide loupe videos for every inquiry.
+              </p>
+            </div>
+            <div class="approach-item">
+              <h4>Certification</h4>
+              <p>
+                All investment-grade stones are accompanied by reports from GIA, GRS, or Lotus
+                Gemology confirming identity and treatment status.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
 
+      <!-- WORKING TOGETHER -->
+      <section class="section-padding working-section">
+        <div class="container fade-in">
+          <h2 class="text-light">Working Together</h2>
+          <div class="divider"></div>
+          <p>
+            We do not maintain a public cart. If you seek a specific stone or wish to view a piece
+            from our collection, we invite you to start a conversation.
+          </p>
+          <p>We ship securely worldwide via Brinks or Malca-Amit.</p>
+          <br />
+          <a href="#contact" class="btn btn-gold">Start a Conversation</a>
+        </div>
+      </section>
+
+      <!-- CONTACT & LOCATION -->
+      <section id="contact" class="section-padding contact-section">
+        <div class="container fade-in">
+          <h2>Ratna Shree</h2>
+          <p>Jaipur, Rajasthan, India</p>
+
+          <div class="contact-links">
+            <a href="mailto:contactus@theratnashree.com" class="contact-link"
+              >contactus@theratnashree.com</a
+            >
+
+            <a href="https://api.whatsapp.com/send?phone=917007708339" class="contact-link wa">
+              <svg class="wa-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                />
+              </svg>
+              WhatsApp Inquiries
+            </a>
+          </div>
+
+          <div class="map-container">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1208729.6520645265!2d81.80580508981829!3d25.691872767109615!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399acacd15cd8f3b%3A0x7c6fcb262e62017!2sRatna%20Shree%20-%20The%20Best%20Precious%20Gemstones%20Store%20in%20Prayagraj!5e1!3m2!1sen!2ses!4v1765548873705!5m2!1sen!2ses"
+              width="600"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </section>
     </main>
 
     <!-- FOOTER -->
     <footer>
-        <div class="container">
+      <div class="container">
+        <div class="social-links">
+          <a href="https://www.facebook.com/theratnashree" aria-label="Facebook">
+            <svg class="social-icon" viewBox="0 0 24 24">
+              <path
+                d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"
+              />
+            </svg>
+          </a>
 
-            <div class="social-links">
-                <a href="https://www.facebook.com/theratnashree" aria-label="Facebook">
-                    <svg class="social-icon" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
-                </a>
-                <a href="https://www.instagram.com/theratnashree" aria-label="Instagram">
-                    <svg class="social-icon" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-                </a>
-                <a href="https://x.com/theratnashree" aria-label="X (Twitter)">
-                    <svg class="social-icon" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-                </a>
-            </div>
+          <a href="https://www.instagram.com/theratnashree" aria-label="Instagram">
+            <svg class="social-icon" viewBox="0 0 24 24">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+              />
+            </svg>
+          </a>
 
-            <p>&copy; 2025 Ratna Shree. All rights reserved.</p>
-            <p class="disclaimer">Gemstones are natural materials; appearance may vary by lighting and setting. Certifications available upon request.</p>
-
-            <div class="footer-credit">
-                Powered by <a href="https://ivan.es" target="_blank" rel="noopener noreferrer">Aromazla</a>
-            </div>
+          <a href="https://x.com/theratnashree" aria-label="X (Twitter)">
+            <svg class="social-icon" viewBox="0 0 24 24">
+              <path
+                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+              />
+            </svg>
+          </a>
         </div>
+
+        <p>&copy; 2025 Ratna Shree. All rights reserved.</p>
+        <p class="disclaimer">
+          Gemstones are natural materials; appearance may vary by lighting and setting.
+          Certifications available upon request.
+        </p>
+
+        <div class="footer-credit">
+          Powered by
+          <a href="https://ivan.es" target="_blank" rel="noopener noreferrer">Aromazla</a>
+        </div>
+      </div>
     </footer>
 
     <!-- JS -->
     <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            // Mobile Menu Logic
-            const toggle = document.querySelector('.mobile-toggle');
-            const menu = document.querySelector('.mobile-menu');
-            const close = document.querySelector('.mobile-close');
-            const links = document.querySelectorAll('.menu-link');
+      document.addEventListener('DOMContentLoaded', () => {
+        // Mobile Menu Logic
+        const toggle = document.querySelector('.mobile-toggle')
+        const menu = document.querySelector('.mobile-menu')
+        const close = document.querySelector('.mobile-close')
+        const links = document.querySelectorAll('.menu-link')
 
-            function toggleMenu() {
-                menu.classList.toggle('active');
+        function toggleMenu() {
+          menu.classList.toggle('active')
+        }
+
+        toggle.addEventListener('click', toggleMenu)
+        close.addEventListener('click', toggleMenu)
+        links.forEach((link) => link.addEventListener('click', toggleMenu))
+
+        // Header Scroll Effect
+        const header = document.getElementById('header')
+        window.addEventListener('scroll', () => {
+          if (window.scrollY > 50) {
+            header.classList.add('scrolled')
+          } else {
+            header.classList.remove('scrolled')
+          }
+        })
+
+        // Fade In Animation on Scroll
+        const observerOptions = {
+          threshold: 0.15,
+          rootMargin: '0px 0px -50px 0px',
+        }
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible')
+              observer.unobserve(entry.target)
             }
+          })
+        }, observerOptions)
 
-            toggle.addEventListener('click', toggleMenu);
-            close.addEventListener('click', toggleMenu);
-            links.forEach(link => link.addEventListener('click', toggleMenu));
-
-            // Header Scroll Effect
-            const header = document.getElementById('header');
-            window.addEventListener('scroll', () => {
-                if (window.scrollY > 50) {
-                    header.classList.add('scrolled');
-                } else {
-                    header.classList.remove('scrolled');
-                }
-            });
-
-            // Fade In Animation on Scroll
-            const observerOptions = {
-                threshold: 0.15,
-                rootMargin: "0px 0px -50px 0px"
-            };
-
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('visible');
-                        observer.unobserve(entry.target);
-                    }
-                });
-            }, observerOptions);
-
-            document.querySelectorAll('.fade-in').forEach(el => {
-                observer.observe(el);
-            });
-        });
+        document.querySelectorAll('.fade-in').forEach((el) => {
+          observer.observe(el)
+        })
+      })
     </script>
-</body>
+  </body>
 </html>
